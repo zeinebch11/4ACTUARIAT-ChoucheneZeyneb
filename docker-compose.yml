@@ -34,6 +34,7 @@ services:
 
   frontend:
     build: ./frontend
+    image: VOTRE_COMPTE/chouchenezeyneb_4actuariat_gestionprojets-frontend:latest
     container_name: frontend
     ports:
       - "4200:80"
